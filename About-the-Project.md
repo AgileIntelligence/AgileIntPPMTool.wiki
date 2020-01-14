@@ -1,0 +1,1 @@
+Our goal is to build a basic Proof of Concept of a Personal Project Management Tool with Spring Boot, React and Redux
